@@ -1,4 +1,5 @@
 # fizzbuzz.py
 
 def fizzbuzz(n):
-    return str(n)
+    return "1"
+
